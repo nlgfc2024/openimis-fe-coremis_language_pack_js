@@ -354,5 +354,7 @@
   "appraisal.shortlist.overall": "No city places",
   "appraisal.shortlist.confirmMessage": "Scored applicants are ranked by score, then submission time, and the top places of each city are shortlisted for physical due diligence. Running it again replaces the previous shortlist.",
   "appraisal.report.city": "City",
-  "appraisal.report.outsideCities": "Outside the cities"
+  "appraisal.report.outsideCities": "Outside the cities",
+  "appraisal.report.byGroup": "By city",
+  "appraisal.refusal.outside_quotas": "Some scored applicants' business city has no places this round, so they can't be shortlisted. Add the city's places to the configuration, or reopen them and decide again."
 }
