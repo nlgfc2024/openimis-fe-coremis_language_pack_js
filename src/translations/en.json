@@ -352,11 +352,11 @@
   "socialProtection.benefitPlan.users.error.selfRevoke": "You cannot remove your own access to this Program.",
   "social_protection.gql_benefit_plan_all_access_perms": "Social Protection | Access All Programs",
   "social_protection.gql_benefit_plan_assignment_manage_perms": "Social Protection | Program User Assignments Manage",
-  "projectSocialProtection.beneficiaryGrant.tab.businessAppraisal": "Business appraisal",
-  "projectSocialProtection.beneficiaryGrant.tab.utilisationAssessment": "Utilisation assessment",
-  "projectSocialProtection.beneficiaryGrant.field.business_plan_reference": "Business plan reference",
-  "projectSocialProtection.beneficiaryGrant.field.business_plan_status": "Business plan status",
-  "projectSocialProtection.beneficiaryGrant.field.utilization_percentage": "Utilisation (%)",
-  "projectSocialProtection.beneficiaryGrant.task.title": "Business plan approval",
+  "grantManagement.tab.businessAppraisal": "Business appraisal",
+  "grantManagement.tab.utilisationAssessment": "Utilisation assessment",
+  "grantManagement.field.business_plan_reference": "Business plan reference",
+  "grantManagement.field.business_plan_status": "Business plan status",
+  "grantManagement.field.utilization_percentage": "Utilisation (%)",
+  "grantManagement.task.title": "Business plan approval",
   "socialProtection.benefitPlan.trainingDisqualificationPercentage": "Training disqualification percentage"
 }
