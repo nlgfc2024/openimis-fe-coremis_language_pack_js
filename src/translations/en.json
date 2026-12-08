@@ -5,6 +5,8 @@
   "enrolment.guidance.individual": "First, enrol individuals to the Program on this screen and submit them. They then go to your supervisor for approval. Once approved, you can assign the approved individuals to their trainings under the Trainings tab.",
   "enrolment.guidance.household": "First, enrol households to the Program on this screen and submit them. They then go to your supervisor for approval. Once approved, you can assign the approved households to their trainings under the Trainings tab.",
   "householdValidation.uploadValidationList.buttonLabel": "Upload List",
+  "householdValidation.individualValidation.importSuccess.title": "Individual validation list imported successfully",
+  "householdValidation.individualValidation.importSuccess.message": "The validation decisions have been saved. Review the import summary for applied and skipped rows.",
   "addToNewGroup": "Add individual to this household",
   "changeGroupButtonTooltip": "Move to another household.",
   "claim_batch.groupBy": "Household By",
