@@ -341,6 +341,7 @@
   "socialProtection.approvalTable.district": "City",
   "socialProtection.approvalTable.traditional_authority": "Constituency",
   "socialProtection.approvalTable.village": "Neighbourhood",
+  "grantManagement.field.business_plan_document_id": "Business investment plan document",
   "grantManagement.field.business_plan_reference": "Business investment plan reference",
   "grantManagement.field.business_plan_status": "Business investment plan status",
   "grantManagement.tab.businessAppraisal": "Business appraisal",
