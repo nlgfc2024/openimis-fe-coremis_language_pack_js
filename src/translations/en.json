@@ -5,6 +5,8 @@
   "enrolment.guidance.individual": "Review the eligibility criteria and preview eligible individuals. Submit the enrolment request for approval. Once approved, assign the individuals to their trainings under the Trainings tab.",
   "enrolment.guidance.household": "Review the eligibility criteria and preview eligible households. Submit the enrolment request for approval. Once approved, assign the households to their trainings under the Trainings tab.",
   "householdValidation.uploadValidationList.buttonLabel": "Upload List",
+  "householdValidation.filter.totalHouseholdsTarget": "Total Target",
+  "householdValidation.filter.totalIndividualsTarget": "Total Target",
   "addToNewGroup": "Add individual to this household",
   "changeGroupButtonTooltip": "Move to another household.",
   "claim_batch.groupBy": "Household By",
