@@ -1,4 +1,7 @@
 {
+  "householdValidation.menu.generateValidationList": "Validation",
+  "householdValidation.generateValidationList.pageTitle": "Validation",
+  "householdValidation.generateValidationList.helmetTitle": "Validation",
   "currency": "MWK",
   "location.microCatchment.download.button": "Export",
   "enrolment.guidance.title": "Enrolment review and approval",
