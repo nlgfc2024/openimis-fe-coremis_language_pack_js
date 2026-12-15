@@ -200,6 +200,7 @@
   "menu.groups": "Households",
   "moveToNewGroup": "New Household",
   "openSearchReports.openSearch.groupReports": "Household reports",
+  "openSearchReports.openSearch.beneficiaryReports": "Public works reports",
   "paymentPlan.type.benefitplan": "Phase",
   "paymentCycle.PaymentCyclePage.taskCreated.header": "Task created successfully",
   "paymentCycle.PaymentCyclePage.taskCreated.body": "The payment cycle will be created once the task is approved.",
